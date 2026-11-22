@@ -1,6 +1,6 @@
 <div align="center">
 
-# WebDL
+# RapidGator Ultimate Free Tier
 
 **A Windows download manager for sites that limit you to one file per IP.**  
 Paste a list, give every download its own SOCKS5 proxy, and only sit down when a captcha actually needs a person.
